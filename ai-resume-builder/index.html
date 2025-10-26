@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AI Resume Builder</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header>
+    <h1>AI Resume Builder</h1>
+    <p>Build your professional resume with AI assistance</p>
+  </header>
+
+  <main>
+    <section class="form-section">
+      <h2>Enter Your Details</h2>
+      <form id="resume-form">
+        <label>Name</label>
+        <input type="text" id="name" placeholder="John Doe" required>
+
+        <label>Email</label>
+        <input type="email" id="email" placeholder="john@example.com" required>
+
+        <label>Phone</label>
+        <input type="text" id="phone" placeholder="+1 234 567 890" required>
+
+        <label>Summary</label>
+        <textarea id="summary" rows="3" placeholder="Write a short professional summary..."></textarea>
+
+        <label>Skills (comma-separated)</label>
+        <input type="text" id="skills" placeholder="JavaScript, Python, AI, Machine Learning">
+
+        <label>Experience</label>
+        <textarea id="experience" rows="4" placeholder="Describe your work experience..."></textarea>
+
+        <label>Education</label>
+        <textarea id="education" rows="3" placeholder="Describe your educational background..."></textarea>
+
+        <button type="button" id="generate-ai">✨ Generate with AI</button>
+        <button type="submit">Preview Resume</button>
+      </form>
+    </section>
+
+    <section class="preview-section">
+      <h2>Live Preview</h2>
+      <div id="resume-preview">
+        <p>Your generated resume will appear here...</p>
+      </div>
+      <button id="download-pdf">⬇️ Download as PDF</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2025 AI Resume Builder | Open Source (MIT)</p>
+  </footer>
+
+  <script src="js/ai.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

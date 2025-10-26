@@ -1,0 +1,56 @@
+body {
+  font-family: 'Inter', sans-serif;
+  background: #f4f6fa;
+  margin: 0;
+  color: #222;
+}
+header {
+  text-align: center;
+  background: #1e293b;
+  color: #fff;
+  padding: 1rem 0;
+}
+main {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  margin: 20px;
+  gap: 20px;
+}
+.form-section, .preview-section {
+  background: #fff;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  flex: 1 1 45%;
+}
+input, textarea, button {
+  width: 100%;
+  padding: 10px;
+  margin-top: 6px;
+  margin-bottom: 12px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 1rem;
+}
+button {
+  background: #2563eb;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+button:hover { background: #1e40af; }
+#resume-preview {
+  border: 1px solid #ccc;
+  padding: 15px;
+  border-radius: 8px;
+  background: #fafafa;
+  min-height: 300px;
+}
+footer {
+  text-align: center;
+  padding: 10px;
+  background: #1e293b;
+  color: white;
+  margin-top: 30px;
+}
